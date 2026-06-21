@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                text-align: center;
+                background: linear-gradient(green,brown);
+            }
+            h1{
+                color: aqua;
+                font-size: 8vw;
+                text-shadow: black;
+            }
+            img{
+                width: 700px;
+                border-radius: 20px;
+            }
+            button{
+                background: orange;
+                color: white;
+                padding:20px 40px;
+                border: 1px solid black;
+                border-radius: 20px;
+                font-size: 10vw;
+                cursor: pointer;
+            }
+            #lec,
+            #rec{
+                position: fixed;
+                top: 0%;
+                width: 50%;
+                height: 100%;
+                background:
+                repeating-linear-gradient(
+                    90deg,
+                    rgb(2, 255, 49) 0px,
+                    rgb(217, 255, 0) 10px,
+                    red 10px,
+                    red 20px
+                );
+                z-index: 1000;
+                transition: 2s;
+            }
+            #lec{
+                left: 0;
+            }
+            #rec{
+                right: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="lec"></div>
+        <div id="rec"></div>
+        <h1>STRONG HANDS, A STEADY HEART</h1>
+        <img src="tenor5.png">
+        <br><br>
+        <img src="tenor6.png">
+        <br><br>
+        <button
+        onclick="window.location.href='index.html'">
+        PREVIOUS
+        </button>
+        <script>
+            window.onload=function(){
+                document.getElementById("lec").style.left="-50%";
+                document.getElementById("rec").style.right="-50%";
+            }
+        </script>
+    </body>
+</html>
